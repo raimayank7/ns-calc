@@ -10,7 +10,7 @@
      Margin     margin = (price - cost)/price; markup = (price - cost)/cost */
 (function (G) {
   'use strict';
-  function r2(n) { return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function r2(n) { return Math.round((+n + Number.EPSILON) * 100) / 100; }
   function num(v) { var n = parseFloat(String(v == null ? '' : v).replace(/,/g, '')); return isFinite(n) ? n : NaN; }
   function pos(v) { var n = num(v); return isFinite(n) && n >= 0 ? n : NaN; }
 

@@ -27,3 +27,13 @@
 .fl-lesson .tryit{border:1px dashed var(--line);border-radius:var(--r);padding:12px 14px;margin:14px 0;background:var(--surface2)}
 .fl-lesson table td.r,.fl-lesson table th.r{text-align:end;font-variant-numeric:tabular-nums}
 @media print{.cx-tabs,.fw-opts,.fw-crumbs button{display:none!important}}
+/* Learn Accounting is a course: lesson number, Previous / Next lesson, and the start page lined up with the lessons (owner 11 Dec 2026) */
+.fl-lesson .lesson-of{margin:0 0 4px;font-size:.85rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.lesson-steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 8px}
+.lesson-steps a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;min-height:44px}
+.lesson-steps a:hover{border-color:var(--accent)}
+.lesson-steps a small{color:var(--soft);font-weight:600}
+.lesson-steps .ln-next{text-align:end;grid-column:2}
+.lesson-steps .ln-next b{color:var(--accent)}
+.fl-lesson .lesson-all,.lesson-all{margin:0 0 18px;text-align:center}
+@media (max-width:560px){.lesson-steps{grid-template-columns:1fr}.lesson-steps .ln-next{grid-column:1;text-align:start}.lesson-steps>span{display:none}}
